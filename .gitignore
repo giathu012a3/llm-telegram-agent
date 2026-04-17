@@ -1,0 +1,23 @@
+# Môi trường ảo Python
+.venv/
+venv/
+venv12/
+ENV/
+env/
+
+# Biến môi trường & cấu hình mật (TUYỆT ĐỐI KHÔNG PUSH LÊN GITHUB)
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Log files
+*.log
+
+# Cấu hình IDE (VSCode, PyCharm...)
+.vscode/
+.idea/
+.DS_Store
